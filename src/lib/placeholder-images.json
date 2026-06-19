@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-image",
-      "description": "Un equipo diverso de jóvenes profesionales colaborando en un proyecto tecnológico en una oficina moderna y vibrante",
-      "imageUrl": "https://picsum.photos/seed/collaborative-team-tech/1200/800",
-      "imageHint": "diverse team"
+      "description": "Un joven profesional sonriente trabajando con su computadora en un ambiente moderno y luminoso, representando el éxito laboral",
+      "imageUrl": "https://picsum.photos/seed/young-success-laptop/1200/800",
+      "imageHint": "smiling professional"
     },
     {
       "id": "mentor-1",
