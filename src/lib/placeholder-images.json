@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-image",
-      "description": "Hero section showing young professionals collaborating",
-      "imageUrl": "https://picsum.photos/seed/nexumperu-hero/1200/600",
-      "imageHint": "collaborative office"
+      "description": "Personas conversando en una oficina moderna",
+      "imageUrl": "https://picsum.photos/seed/nexumperu-hero-conv/1200/600",
+      "imageHint": "office conversation"
     },
     {
       "id": "mentor-1",

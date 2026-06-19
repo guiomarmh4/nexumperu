@@ -1,12 +1,14 @@
-
 "use client";
 
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Briefcase, Users, BrainCircuit, Rocket, ChevronRight } from "lucide-react";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function LandingPage() {
+  const heroImage = PlaceHolderImages.find(img => img.id === "hero-image");
+
   return (
     <div className="min-h-screen bg-background">
       {/* Header */}
@@ -50,13 +52,15 @@ export default function LandingPage() {
             </div>
           </div>
           <div className="relative aspect-video rounded-3xl overflow-hidden shadow-2xl slide-up" style={{ animationDelay: '0.2s' }}>
-            <Image 
-              src="https://picsum.photos/seed/nexumperu-hero/1200/600" 
-              alt="NexumPeru Talento" 
-              fill 
-              className="object-cover"
-              data-ai-hint="collaborative office"
-            />
+            {heroImage && (
+              <Image 
+                src={heroImage.imageUrl} 
+                alt={heroImage.description} 
+                fill 
+                className="object-cover"
+                data-ai-hint={heroImage.imageHint}
+              />
+            )}
           </div>
         </div>
       </section>
