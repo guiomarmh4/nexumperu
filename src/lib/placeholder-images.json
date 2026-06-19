@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-image",
-      "description": "Un joven profesional trabajando con una laptop en un espacio de coworking moderno y luminoso",
-      "imageUrl": "https://picsum.photos/seed/young-professional-tech/1200/800",
-      "imageHint": "young professional"
+      "description": "Un equipo diverso de jóvenes profesionales colaborando en un proyecto tecnológico en una oficina moderna y vibrante",
+      "imageUrl": "https://picsum.photos/seed/collaborative-team-tech/1200/800",
+      "imageHint": "diverse team"
     },
     {
       "id": "mentor-1",
