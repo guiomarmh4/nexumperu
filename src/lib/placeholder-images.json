@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-image",
-      "description": "Una persona joven trabajando concentrada con una computadora en una oficina moderna",
-      "imageUrl": "https://picsum.photos/seed/person-with-laptop/1200/800",
-      "imageHint": "person laptop"
+      "description": "Un joven profesional trabajando con una laptop en un espacio de coworking moderno y luminoso",
+      "imageUrl": "https://picsum.photos/seed/young-professional-tech/1200/800",
+      "imageHint": "young professional"
     },
     {
       "id": "mentor-1",
