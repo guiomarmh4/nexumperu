@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-image",
-      "description": "Una computadora moderna en un espacio de trabajo minimalista y profesional",
-      "imageUrl": "https://picsum.photos/seed/laptop-workspace/1200/800",
-      "imageHint": "laptop workspace"
+      "description": "Una persona joven trabajando concentrada con una computadora en una oficina moderna",
+      "imageUrl": "https://picsum.photos/seed/person-with-laptop/1200/800",
+      "imageHint": "person laptop"
     },
     {
       "id": "mentor-1",
