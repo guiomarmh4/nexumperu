@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "Un joven profesional con traje elegante trabajando en un entorno corporativo moderno, representando profesionalismo y éxito.",
+      "imageUrl": "https://picsum.photos/seed/young-man-suit-office/1200/800",
+      "imageHint": "professional suit"
+    },
+    {
+      "id": "mentor-1",
+      "description": "Volunteer mentor professional",
+      "imageUrl": "https://picsum.photos/seed/mentor1/200/200",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "mentor-2",
+      "description": "Volunteer mentor professional",
+      "imageUrl": "https://picsum.photos/seed/mentor2/200/200",
+      "imageHint": "smiling professional"
+    },
+    {
+      "id": "mentor-3",
+      "description": "Volunteer mentor professional",
+      "imageUrl": "https://picsum.photos/seed/mentor3/200/200",
+      "imageHint": "business person"
+    },
+    {
+      "id": "training-cv",
+      "description": "Micro-learning course for CV writing",
+      "imageUrl": "https://picsum.photos/seed/cv-course/400/300",
+      "imageHint": "writing resume"
+    },
+    {
+      "id": "training-softskills",
+      "description": "Micro-learning course for soft skills",
+      "imageUrl": "https://picsum.photos/seed/softskills/400/300",
+      "imageHint": "public speaking"
+    }
+  ]
+}
