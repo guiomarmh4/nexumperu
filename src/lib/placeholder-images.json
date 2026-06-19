@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-image",
-      "description": "Personas conversando en una oficina moderna",
-      "imageUrl": "https://picsum.photos/seed/nexumperu-hero-conv/1200/600",
-      "imageHint": "office conversation"
+      "description": "Equipo de trabajo colaborando en una oficina moderna y luminosa",
+      "imageUrl": "https://picsum.photos/seed/office-team-nexum/1200/800",
+      "imageHint": "office team"
     },
     {
       "id": "mentor-1",
