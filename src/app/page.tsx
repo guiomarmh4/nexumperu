@@ -1,14 +1,10 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Briefcase, Users, BrainCircuit, Rocket, ChevronRight } from "lucide-react";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function LandingPage() {
-  const heroImage = PlaceHolderImages.find(img => img.id === "hero-image");
-
   return (
     <div className="min-h-screen bg-background">
       {/* Header */}
@@ -29,38 +25,25 @@ export default function LandingPage() {
       </header>
 
       {/* Hero Section */}
-      <section className="pt-32 pb-20 px-4">
-        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-          <div className="space-y-6 slide-up">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium">
-              <Rocket className="w-4 h-4" />
-              <span>Plataforma #1 de Empleo Joven en Perú</span>
-            </div>
-            <h1 className="text-5xl md:text-6xl font-headline font-bold text-foreground leading-tight">
-              Impulsa tu <span className="text-primary">Carrera</span> con el Nexo Correcto.
-            </h1>
-            <p className="text-lg text-muted-foreground max-w-lg">
-              Conecta con vacantes exclusivas, mentorías voluntarias y capacitación express para jóvenes talentos.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <Button size="lg" className="rounded-full text-lg h-14 px-8" asChild>
-                <Link href="/dashboard">Soy Candidato <ChevronRight className="ml-2 w-5 h-5" /></Link>
-              </Button>
-              <Button size="lg" variant="outline" className="rounded-full text-lg h-14 px-8" asChild>
-                <Link href="/recruiter">Soy Reclutador</Link>
-              </Button>
-            </div>
+      <section className="pt-40 pb-24 px-4">
+        <div className="max-w-4xl mx-auto text-center space-y-8 slide-up">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold">
+            <Rocket className="w-4 h-4" />
+            <span>Plataforma #1 de Empleo Joven en Perú</span>
           </div>
-          <div className="relative aspect-video rounded-3xl overflow-hidden shadow-2xl slide-up" style={{ animationDelay: '0.2s' }}>
-            {heroImage && (
-              <Image 
-                src={heroImage.imageUrl} 
-                alt={heroImage.description} 
-                fill 
-                className="object-cover"
-                data-ai-hint={heroImage.imageHint}
-              />
-            )}
+          <h1 className="text-5xl md:text-7xl font-headline font-bold text-foreground leading-tight">
+            Impulsa tu <span className="text-primary">Carrera</span> con el Nexo Correcto.
+          </h1>
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+            Conecta con vacantes exclusivas, mentorías voluntarias y capacitación express diseñada para los talentos del mañana.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center pt-6">
+            <Button size="lg" className="rounded-full text-lg h-14 px-10" asChild>
+              <Link href="/dashboard">Soy Candidato <ChevronRight className="ml-2 w-5 h-5" /></Link>
+            </Button>
+            <Button size="lg" variant="outline" className="rounded-full text-lg h-14 px-10" asChild>
+              <Link href="/recruiter">Soy Reclutador</Link>
+            </Button>
           </div>
         </div>
       </section>
